@@ -52,6 +52,7 @@ pipeline {
             agent {
                 docker {
                     image 'django:latest'
+                    reuseNode true
                 }
             }
             steps {
