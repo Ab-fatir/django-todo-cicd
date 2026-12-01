@@ -50,8 +50,8 @@ pipeline {
 
         stage('Build') {
             agent {
-                docker {
-                    image 'django:latest'
+                dockerfile {
+                    filename 'Dockerfile'
                     reuseNode true
                 }
             }
